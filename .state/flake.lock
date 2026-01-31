@@ -1,0 +1,737 @@
+{
+  "nodes": {
+    "base16": {
+      "inputs": {
+        "fromYaml": "fromYaml"
+      },
+      "locked": {
+        "lastModified": 1755819240,
+        "narHash": "sha256-qcMhnL7aGAuFuutH4rq9fvAhCpJWVHLcHVZLtPctPlo=",
+        "owner": "SenchoPens",
+        "repo": "base16.nix",
+        "rev": "75ed5e5e3fce37df22e49125181fa37899c3ccd6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "SenchoPens",
+        "repo": "base16.nix",
+        "type": "github"
+      }
+    },
+    "base16-fish": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1765809053,
+        "narHash": "sha256-XCUQLoLfBJ8saWms2HCIj4NEN+xNsWBlU1NrEPcQG4s=",
+        "owner": "tomyun",
+        "repo": "base16-fish",
+        "rev": "86cbea4dca62e08fb7fd83a70e96472f92574782",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tomyun",
+        "repo": "base16-fish",
+        "rev": "86cbea4dca62e08fb7fd83a70e96472f92574782",
+        "type": "github"
+      }
+    },
+    "base16-helix": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1776754714,
+        "narHash": "sha256-E3OAK27smtATTmX45uoTSRsVD+Y+ZiVVfgM/tjpbtYg=",
+        "owner": "tinted-theming",
+        "repo": "base16-helix",
+        "rev": "4d508123037e7851ad36ebf7d9c48b0e9e1eb581",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tinted-theming",
+        "repo": "base16-helix",
+        "type": "github"
+      }
+    },
+    "base16-vim": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1732806396,
+        "narHash": "sha256-e0bpPySdJf0F68Ndanwm+KWHgQiZ0s7liLhvJSWDNsA=",
+        "owner": "tinted-theming",
+        "repo": "base16-vim",
+        "rev": "577fe8125d74ff456cf942c733a85d769afe58b7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tinted-theming",
+        "repo": "base16-vim",
+        "rev": "577fe8125d74ff456cf942c733a85d769afe58b7",
+        "type": "github"
+      }
+    },
+    "cache-server": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797797808,
+        "narHash": "sha256-MiiYFTZJtwLVi0rT3aRIiY9Kd3yi8EoH8cLKc+wImCU=",
+        "owner": "icedos",
+        "repo": "cache-server",
+        "rev": "694aaa4b6ef4bc6fbacf848c38f431ba3c2fc4cf",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "ref": "cache",
+        "repo": "cache-server",
+        "type": "github"
+      }
+    },
+    "celluloid-shader": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1,
+        "narHash": "sha256-5QHzCvYPYpXDefPqXV5Whc7iap2nfR5s0nAI99jGd10=",
+        "path": "/nix/store/jpxzw101l4aalv7a6pm64s4w2vmg6xis-FSR.glsl",
+        "type": "path"
+      },
+      "original": {
+        "path": "/nix/store/jpxzw101l4aalv7a6pm64s4w2vmg6xis-FSR.glsl",
+        "type": "path"
+      }
+    },
+    "firefox-gnome-theme": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1783570805,
+        "narHash": "sha256-ptl5aRlCv9/uRSv2u8Hq8UFVFeZ6Q/bT049bpqNgc3w=",
+        "owner": "rafaelmardojai",
+        "repo": "firefox-gnome-theme",
+        "rev": "5602ed62d638142c1ab31dccd01dfbfb28841225",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rafaelmardojai",
+        "repo": "firefox-gnome-theme",
+        "type": "github"
+      }
+    },
+    "flake-parts": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "icedos-github_icedos_desktop-stylix",
+          "stylix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1782949081,
+        "narHash": "sha256-vp6Y/Grm98ESt6ceOkWiHWyZRDV3J1RID4w+6NWK9yA=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "17c9d6cdfc60c64f4ee8d306f9bc0b4ccb51481e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_2": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "icedos-github_icedos_providers-nur",
+          "nur",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1733312601,
+        "narHash": "sha256-4pDvzqnegAfRkPwO3wmwBhVi/Sye1mzps0zHWYnP88c=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "205b12d8b7cd4802fbcb8e8ef6a0f1408781a4f9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "fromYaml": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1731966426,
+        "narHash": "sha256-lq95WydhbUTWig/JpqiB7oViTcHFP8Lv41IGtayokA8=",
+        "owner": "SenchoPens",
+        "repo": "fromYaml",
+        "rev": "106af9e2f715e2d828df706c386a685698f3223b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "SenchoPens",
+        "repo": "fromYaml",
+        "type": "github"
+      }
+    },
+    "gnome-shell": {
+      "flake": false,
+      "locked": {
+        "host": "gitlab.gnome.org",
+        "lastModified": 1776175984,
+        "narHash": "sha256-RJFlFW8GiMei6oqUGrMkGEvVqOH8U7Q8abc1yK4VKD8=",
+        "owner": "GNOME",
+        "repo": "gnome-shell",
+        "rev": "e0fdc4c13250e9a9b8ea9594c83925274f4a5dca",
+        "type": "gitlab"
+      },
+      "original": {
+        "host": "gitlab.gnome.org",
+        "owner": "GNOME",
+        "ref": "50.1",
+        "repo": "gnome-shell",
+        "type": "gitlab"
+      }
+    },
+    "home-manager": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797631142,
+        "narHash": "sha256-c9rrvbLgGgexQwot/5DPVymKy+qTZk0YuGo+g38OV9I=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "6249d08823f93dc35cb6fdfaeab58acce9de216a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "6249d08823f93dc35cb6fdfaeab58acce9de216a",
+        "type": "github"
+      }
+    },
+    "icedos": {
+      "inputs": {
+        "cache-server": "cache-server",
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1797280334,
+        "narHash": "sha256-4Lv+53kn65VV1wad7ixBcoCn2hL6h2vNYGjktGUa2NE=",
+        "owner": "icedos",
+        "repo": "core",
+        "rev": "1be4effd75128108600be1ead9ade0f23d354cfd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "repo": "core",
+        "type": "github"
+      }
+    },
+    "icedos-config": {
+      "inputs": {
+        "icedos": "icedos"
+      },
+      "locked": {
+        "lastModified": 1,
+        "narHash": "sha256-zxGg1NVkwRdCjKEmAZZxHi9/GAMVLozPCDQgsFSsXFw=",
+        "path": "/nix/store/1ib4g25wmch690iywgl1n4gyvc4d5ld5-icedos-config",
+        "type": "path"
+      },
+      "original": {
+        "path": "/nix/store/1ib4g25wmch690iywgl1n4gyvc4d5ld5-icedos-config",
+        "type": "path"
+      }
+    },
+    "icedos-github_icedos_ai-tools": {
+      "locked": {
+        "lastModified": 1797779229,
+        "narHash": "sha256-3QU05PVx28lroi0etqWFnJFVghAK6mxeKDPKTYgYC4E=",
+        "owner": "icedos",
+        "repo": "ai-tools",
+        "rev": "05d37db700b82cef43d7c9773ee26a6298f52a56",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "repo": "ai-tools",
+        "rev": "05d37db700b82cef43d7c9773ee26a6298f52a56",
+        "type": "github"
+      }
+    },
+    "icedos-github_icedos_apps": {
+      "locked": {
+        "lastModified": 1797788141,
+        "narHash": "sha256-BBRun72O21pN9+SMUnxlgvSlr8/fwrs7NBJXVyzWH0I=",
+        "owner": "icedos",
+        "repo": "apps",
+        "rev": "adb940bb74edadf105a696fc2e3c769a7923bf97",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "repo": "apps",
+        "rev": "adb940bb74edadf105a696fc2e3c769a7923bf97",
+        "type": "github"
+      }
+    },
+    "icedos-github_icedos_apps-celluloid": {
+      "inputs": {
+        "celluloid-shader": "celluloid-shader"
+      },
+      "locked": {
+        "lastModified": 1,
+        "narHash": "sha256-e6ECStPgOzCF6GLrPawm+p6nD/IsSJY1elJVnBMsr2w=",
+        "path": "/nix/store/gjy2rqnfy10nqpqkkbg6slbyp84y1xrb-icedos-github_icedos_apps-celluloid-subflake",
+        "type": "path"
+      },
+      "original": {
+        "path": "/nix/store/gjy2rqnfy10nqpqkkbg6slbyp84y1xrb-icedos-github_icedos_apps-celluloid-subflake",
+        "type": "path"
+      }
+    },
+    "icedos-github_icedos_desktop": {
+      "locked": {
+        "lastModified": 1796074920,
+        "narHash": "sha256-uwUEQzmx4t79Cyax0NXmShQU4FRp25vI7+/Z9wWamrA=",
+        "owner": "icedos",
+        "repo": "desktop",
+        "rev": "d57fef6d0805caab612fafe8d13b894e31110b55",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "repo": "desktop",
+        "rev": "d57fef6d0805caab612fafe8d13b894e31110b55",
+        "type": "github"
+      }
+    },
+    "icedos-github_icedos_desktop-stylix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "stylix": "stylix"
+      },
+      "locked": {
+        "lastModified": 1,
+        "narHash": "sha256-/TW/ErHjm310ltRbuY/vKm1NDkgrbLbtdI1eZ8fXnkU=",
+        "path": "/nix/store/ydcl4gl9mkb30q1sxqw986ki54yrr1jz-icedos-github_icedos_desktop-stylix-subflake",
+        "type": "path"
+      },
+      "original": {
+        "path": "/nix/store/ydcl4gl9mkb30q1sxqw986ki54yrr1jz-icedos-github_icedos_desktop-stylix-subflake",
+        "type": "path"
+      }
+    },
+    "icedos-github_icedos_hardware": {
+      "locked": {
+        "lastModified": 1797709693,
+        "narHash": "sha256-IPiyNZYDSRoWGj/wUeiDZ5ca+5igzA0fGXKseYjnDIQ=",
+        "owner": "icedos",
+        "repo": "hardware",
+        "rev": "467625a4dcd16f4b6322d30dbe80d3fe142d48b6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "repo": "hardware",
+        "rev": "467625a4dcd16f4b6322d30dbe80d3fe142d48b6",
+        "type": "github"
+      }
+    },
+    "icedos-github_icedos_kde": {
+      "locked": {
+        "lastModified": 1796891946,
+        "narHash": "sha256-69+0hpUetHKzhZVCU5N96pO86aNI5Rg8Acl/nSvs7LM=",
+        "owner": "icedos",
+        "repo": "kde",
+        "rev": "62a02182c71f994ad03a3876733e7ef3f84a5305",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "repo": "kde",
+        "rev": "62a02182c71f994ad03a3876733e7ef3f84a5305",
+        "type": "github"
+      }
+    },
+    "icedos-github_icedos_kde-default": {
+      "inputs": {
+        "home-manager": [
+          "home-manager"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "plasma-manager": "plasma-manager"
+      },
+      "locked": {
+        "lastModified": 1,
+        "narHash": "sha256-wZHYcT5083dXG97NOErleTeHJSUWcUXLiQZClazgpLs=",
+        "path": "/nix/store/dypwcf1ywzz3s8dwm0xd5swfiv6pf4y6-icedos-github_icedos_kde-default-subflake",
+        "type": "path"
+      },
+      "original": {
+        "path": "/nix/store/dypwcf1ywzz3s8dwm0xd5swfiv6pf4y6-icedos-github_icedos_kde-default-subflake",
+        "type": "path"
+      }
+    },
+    "icedos-github_icedos_kde-plasmazones": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "plasmazones": "plasmazones"
+      },
+      "locked": {
+        "lastModified": 1,
+        "narHash": "sha256-8T5XIy2HOJfmeywUzTQcFoEMSM8/9yScP9LMQQjBUho=",
+        "path": "/nix/store/1likvg5ynqy2i2shw6cwjbgh6maxa72n-icedos-github_icedos_kde-plasmazones-subflake",
+        "type": "path"
+      },
+      "original": {
+        "path": "/nix/store/1likvg5ynqy2i2shw6cwjbgh6maxa72n-icedos-github_icedos_kde-plasmazones-subflake",
+        "type": "path"
+      }
+    },
+    "icedos-github_icedos_providers": {
+      "locked": {
+        "lastModified": 1792417726,
+        "narHash": "sha256-XDf7/OapwUX8k4ovsWKjHlRb4vl/9zeUDb1xfF2ledI=",
+        "owner": "icedos",
+        "repo": "providers",
+        "rev": "efbf9c9e0ab2b7eb56ddd0dcacfc31273229a55f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "repo": "providers",
+        "rev": "efbf9c9e0ab2b7eb56ddd0dcacfc31273229a55f",
+        "type": "github"
+      }
+    },
+    "icedos-github_icedos_providers-nur": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "nur": "nur_2"
+      },
+      "locked": {
+        "lastModified": 1,
+        "narHash": "sha256-7hpu7gWPAe7wzA05sE2oeVGkH+gbILv48i39ada7py4=",
+        "path": "/nix/store/c4kbdm8j9zl9vl23mgclszb7cki87n36-icedos-github_icedos_providers-nur-subflake",
+        "type": "path"
+      },
+      "original": {
+        "path": "/nix/store/c4kbdm8j9zl9vl23mgclszb7cki87n36-icedos-github_icedos_providers-nur-subflake",
+        "type": "path"
+      }
+    },
+    "icedos-github_icedos_tweaks": {
+      "locked": {
+        "lastModified": 1794781021,
+        "narHash": "sha256-GHNkdZRlvFS8YczJrB97LTT5cdfqmdREuAga3bUl2Co=",
+        "owner": "icedos",
+        "repo": "tweaks",
+        "rev": "48a8a2e6b08d490b9d110b92f15521a431f658a6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "repo": "tweaks",
+        "rev": "48a8a2e6b08d490b9d110b92f15521a431f658a6",
+        "type": "github"
+      }
+    },
+    "icedos-state": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1,
+        "narHash": "sha256-ClB+qm896LINCZXiD5xThnucrb+7Z20exKVvPfsZbjo=",
+        "path": "/nix/store/g0l7mwifgjpxbs0sgvmh5rl20g8lq1y5-icedos",
+        "type": "path"
+      },
+      "original": {
+        "path": "/nix/store/g0l7mwifgjpxbs0sgvmh5rl20g8lq1y5-icedos",
+        "type": "path"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      }
+    },
+    "nur": {
+      "inputs": {
+        "flake-parts": [
+          "icedos-github_icedos_desktop-stylix",
+          "stylix",
+          "flake-parts"
+        ],
+        "nixpkgs": [
+          "icedos-github_icedos_desktop-stylix",
+          "stylix",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1785549842,
+        "narHash": "sha256-DCwBZmGsySF7oKGTRgEv2HvpxVXkHT+38VhTM76k0B4=",
+        "owner": "nix-community",
+        "repo": "NUR",
+        "rev": "a9f987b57594e845e3e5cdd423b9a70846d70308",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "NUR",
+        "type": "github"
+      }
+    },
+    "nur_2": {
+      "inputs": {
+        "flake-parts": "flake-parts_2",
+        "nixpkgs": [
+          "icedos-github_icedos_providers-nur",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797846273,
+        "narHash": "sha256-A3PDlV8ES6Zok9r4YZO/dvDD0UHPHfu9NjcYZBF3sZM=",
+        "owner": "nix-community",
+        "repo": "nur",
+        "rev": "b4945b299c37767aa5f5f4bbd86141e343442843",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nur",
+        "type": "github"
+      }
+    },
+    "plasma-manager": {
+      "inputs": {
+        "home-manager": [
+          "icedos-github_icedos_kde-default",
+          "home-manager"
+        ],
+        "nixpkgs": [
+          "icedos-github_icedos_kde-default",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797184887,
+        "narHash": "sha256-Z0iM55+w5aV4in4HWxaW59f2GmDpcpD6imwwUJmgbzg=",
+        "owner": "nix-community",
+        "repo": "plasma-manager",
+        "rev": "d6a5bbf2124e734318b295fc6ed482611bf210dc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "plasma-manager",
+        "rev": "d6a5bbf2124e734318b295fc6ed482611bf210dc",
+        "type": "github"
+      }
+    },
+    "plasmazones": {
+      "inputs": {
+        "nixpkgs": [
+          "icedos-github_icedos_kde-plasmazones",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797728136,
+        "narHash": "sha256-/RbHOFP83iuzaQ6UMBcVku7afWCItrEsWHwv5kTJiUc=",
+        "owner": "phosphorworks",
+        "repo": "PlasmaZones",
+        "rev": "a65624ab5b7b9ca23c66cc1d49f4659350b48164",
+        "type": "github"
+      },
+      "original": {
+        "owner": "phosphorworks",
+        "repo": "PlasmaZones",
+        "rev": "a65624ab5b7b9ca23c66cc1d49f4659350b48164",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "home-manager": "home-manager",
+        "icedos-config": "icedos-config",
+        "icedos-core": [
+          "icedos-config",
+          "icedos"
+        ],
+        "icedos-github_icedos_ai-tools": "icedos-github_icedos_ai-tools",
+        "icedos-github_icedos_apps": "icedos-github_icedos_apps",
+        "icedos-github_icedos_apps-celluloid": "icedos-github_icedos_apps-celluloid",
+        "icedos-github_icedos_desktop": "icedos-github_icedos_desktop",
+        "icedos-github_icedos_desktop-stylix": "icedos-github_icedos_desktop-stylix",
+        "icedos-github_icedos_hardware": "icedos-github_icedos_hardware",
+        "icedos-github_icedos_kde": "icedos-github_icedos_kde",
+        "icedos-github_icedos_kde-default": "icedos-github_icedos_kde-default",
+        "icedos-github_icedos_kde-plasmazones": "icedos-github_icedos_kde-plasmazones",
+        "icedos-github_icedos_providers": "icedos-github_icedos_providers",
+        "icedos-github_icedos_providers-nur": "icedos-github_icedos_providers-nur",
+        "icedos-github_icedos_tweaks": "icedos-github_icedos_tweaks",
+        "icedos-state": "icedos-state",
+        "nixpkgs": "nixpkgs_2"
+      }
+    },
+    "stylix": {
+      "inputs": {
+        "base16": "base16",
+        "base16-fish": "base16-fish",
+        "base16-helix": "base16-helix",
+        "base16-vim": "base16-vim",
+        "firefox-gnome-theme": "firefox-gnome-theme",
+        "flake-parts": "flake-parts",
+        "gnome-shell": "gnome-shell",
+        "nixpkgs": [
+          "icedos-github_icedos_desktop-stylix",
+          "nixpkgs"
+        ],
+        "nur": "nur",
+        "systems": "systems",
+        "tinted-kitty": "tinted-kitty",
+        "tinted-schemes": "tinted-schemes",
+        "tinted-tmux": "tinted-tmux",
+        "tinted-zed": "tinted-zed"
+      },
+      "locked": {
+        "lastModified": 1796772142,
+        "narHash": "sha256-36R2EmHGmBeV716Au00MlA5Jwnf3nPrmLb2u4BNghdQ=",
+        "owner": "nix-community",
+        "repo": "stylix",
+        "rev": "e58bc9045048a20e8e69198b698924c3eac045e5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "stylix",
+        "rev": "e58bc9045048a20e8e69198b698924c3eac045e5",
+        "type": "github"
+      }
+    },
+    "systems": {
+      "locked": {
+        "lastModified": 1774449309,
+        "narHash": "sha256-brhZ8DmuGtzkCYHJg4HEd602amKm89Y9ytsFZ5uWD1w=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "c29398b59d2048c4ab79345812849c9bd15e9150",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "ref": "future-26.11",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "tinted-kitty": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1735730497,
+        "narHash": "sha256-4KtB+FiUzIeK/4aHCKce3V9HwRvYaxX+F1edUrfgzb8=",
+        "owner": "tinted-theming",
+        "repo": "tinted-kitty",
+        "rev": "de6f888497f2c6b2279361bfc790f164bfd0f3fa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tinted-theming",
+        "repo": "tinted-kitty",
+        "type": "github"
+      }
+    },
+    "tinted-schemes": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1785153830,
+        "narHash": "sha256-fNdfCTeCXU3tZG3TMincd+u68qBHQgCr2Ljr/M1mWP0=",
+        "owner": "tinted-theming",
+        "repo": "schemes",
+        "rev": "9bd28ed313560db3c5b605c63bc4e309e78e3fc8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tinted-theming",
+        "repo": "schemes",
+        "type": "github"
+      }
+    },
+    "tinted-tmux": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1785031658,
+        "narHash": "sha256-mZp9O2LjzdMzlqQF3l3fjqsuPBzXy+1qTfBEUGjTlpk=",
+        "owner": "tinted-theming",
+        "repo": "tinted-tmux",
+        "rev": "5d2c67f61ea7af36f16865ab6d541cdba41dc257",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tinted-theming",
+        "repo": "tinted-tmux",
+        "type": "github"
+      }
+    },
+    "tinted-zed": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1785030526,
+        "narHash": "sha256-klZf8UviewRkxuu74Bhbq6tqy7oxebQC7UVRWbbtQxU=",
+        "owner": "tinted-theming",
+        "repo": "base16-zed",
+        "rev": "16f5a8adf4a6b1310d0a61ab172de963e8f76a02",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tinted-theming",
+        "repo": "base16-zed",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
