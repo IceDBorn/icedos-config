@@ -1,0 +1,63 @@
+{
+  "nodes": {
+    "cache-server": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798540677,
+        "narHash": "sha256-ddQod0voP+E/IthWEYXMFzyZPoJTjUO6RHdXUmyk0hE=",
+        "owner": "icedos",
+        "repo": "cache-server",
+        "rev": "555cb1980f904ee467491294a9411293a9429d74",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "ref": "cache",
+        "repo": "cache-server",
+        "type": "github"
+      }
+    },
+    "icedos": {
+      "inputs": {
+        "cache-server": "cache-server",
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1797280334,
+        "narHash": "sha256-4Lv+53kn65VV1wad7ixBcoCn2hL6h2vNYGjktGUa2NE=",
+        "owner": "icedos",
+        "repo": "core",
+        "rev": "1be4effd75128108600be1ead9ade0f23d354cfd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "icedos",
+        "repo": "core",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1798465808,
+        "narHash": "sha256-5MIUMnEVzI7fB5zVYtp7fVQCyDzDlwexov826oEZs/E=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "icedos": "icedos"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
