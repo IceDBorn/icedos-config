@@ -1,0 +1,26 @@
+[[icedos.repositories]]
+url = "github:icedos/apps"
+modules = [
+  "steam-headless",
+]
+
+[icedos.applications.sunshine-headless.session.controllers]
+excludeHost = false
+
+[icedos.applications.sunshine-headless.session.sunshine]
+name = "Saloni City"
+
+[icedos.applications.sunshine]
+capSysAdmin = true
+
+[icedos.applications.sunshine.settings]
+capture = "kms"
+sunshine_name = "Saloni Desktop"
+
+[[icedos.applications.sunshine-headless.apps]]
+name = "Faugus Launcher"
+command = [
+  "proton-launch",
+  "faugus-launcher",
+  "--ui-child",
+]

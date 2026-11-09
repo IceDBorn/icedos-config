@@ -3,39 +3,37 @@ url = "github:icedos/ai-tools"
 modules = ["llamacpp"]
 
 [icedos.ai-tools.llamacpp]
-patches = [
-  { url = "https://github.com/ggml-org/llama.cpp/pull/28507.diff", hash = "sha256-w2vp8CdYk7ksf8XiaW8WEdpcbzRbXV6JJCOJXXYWTk8=" },
-]
+patches = []
 priorityUsers = ["ice"]
 
 [icedos.ai-tools.llamacpp.lifecycle]
-idle = 120
+idle = 400
 
-[icedos.ai-tools.llamacpp.settings]
+[icedos.ai-tools.llamacpp.settings.defaults]
+contextSize = 131072
+cpuMoe = 18
 flashAttn = true
+parallel = 1
 
-[icedos.ai-tools.llamacpp.settings.cache]
+[icedos.ai-tools.llamacpp.settings.defaults.cache]
 typeK = "q8_0"
 typeV = "q8_0"
 
-[icedos.ai-tools.llamacpp.settings.mmproj]
+[icedos.ai-tools.llamacpp.settings.defaults.mmproj]
 offload = false
-path = "/home/ice/.local/share/llamacpp/models/mmproj-Qwen3.8-27B-BF16.gguf"
+path = "/home/ice/.local/share/llamacpp/models/mmproj-Qwen4-35B-A3B-BF16.gguf"
 
-[icedos.ai-tools.llamacpp.settings.model]
-contextSize = 100000
-path = "/home/ice/.local/share/llamacpp/models/RVN-Qwen3.8-27B-Heretic-GSQ-RCO-IQ3_XXS-mtp.gguf"
-
-[icedos.ai-tools.llamacpp.settings.model.thinking-level-map]
+[icedos.ai-tools.llamacpp.settings.defaults.thinkingLevelMap]
 minimal = "low"
+medium = "high"
 high = "xhigh"
 
-[icedos.ai-tools.llamacpp.settings.server]
-parallel = 1
-
-[icedos.ai-tools.llamacpp.settings.spec]
+[icedos.ai-tools.llamacpp.settings.defaults.spec]
 type = "ngram-mod,draft-mtp"
 
-[icedos.ai-tools.llamacpp.settings.spec.draft]
+[icedos.ai-tools.llamacpp.settings.defaults.spec.draft]
 nMax = 2
 sampling = "probabilistic"
+
+[[icedos.ai-tools.llamacpp.settings.models]]
+path = "/home/ice/.local/share/llamacpp/models/Swift-Qwen4-35B-A3B-Uncensored-Heretic-UD-IQ4_XS-00001-of-00002.gguf"

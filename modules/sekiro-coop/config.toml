@@ -1,0 +1,6 @@
+[icedos.applications.sekiro-coop]
+# Game data directory: host/ and join/ play dirs, prefix-host/ and prefix-join/
+# Wine prefixes, and logs-host/ and logs-join/ Proton logs.
+baseDir = "/home/ice/games/sekiro-coop"
+# Proton build used by umu-launcher (the installed Steam compatibility tool).
+protonPath = "/home/ice/.local/share/Steam/compatibilitytools.d/Proton-Wineland Latest"

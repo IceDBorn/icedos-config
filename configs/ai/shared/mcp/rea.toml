@@ -1,0 +1,16 @@
+[[icedos.repositories]]
+url = "github:icedos/ai-tools"
+modules = [
+  "rea-mcp",
+]
+
+[icedos.ai-tools.mcp.rea]
+timeout = 21600000
+
+[icedos.ai-tools.mcp.servers.rea.env]
+TMPDIR = "/mnt/games-ssd/ai-dump/nr-variations/re/tmp"
+GHIDRA_HEADLESS_MAXMEM = "8G"
+REA_GHIDRA_STARTUP_TIMEOUT_MS = "21600000"
+
+[environment.sessionVariables]
+MCP_TOOL_TIMEOUT = "21600000"
