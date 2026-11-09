@@ -3,3 +3,6 @@ url = "github:icedos/gaming"
 modules = [
   "sekirofpsunlock",
 ]
+
+[icedos.applications.sunshine-headless]
+apps = [{name = "Sekiro Co-op Join",command = ["sekiro-coop", "join"]}]

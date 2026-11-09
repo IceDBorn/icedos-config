@@ -1,0 +1,8 @@
+[[icedos.repositories]]
+url = "github:icedos/ai-tools"
+modules = [
+  "chrome-devtools-mcp",
+]
+
+[icedos.ai-tools.mcp.chrome-devtools]
+executablePath = "/run/current-system/sw/bin/helium"

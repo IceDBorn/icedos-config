@@ -1,0 +1,11 @@
+[[icedos.repositories]]
+url = "github:icedos/ai-tools"
+modules = [
+  "agent-relay",
+]
+
+[icedos.ai-tools.integrations.agent-relay]
+hopLimit = 100
+
+[icedos.ai-tools.integrations.agent-relay.web]
+listen = "0.0.0.0"

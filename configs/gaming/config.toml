@@ -2,7 +2,6 @@
 url = "github:icedos/apps"
 modules = [
   "lact",
-  "steam-headless",
 ]
 
 [[icedos.repositories]]
@@ -42,19 +41,6 @@ presentMode = "immediate"
 beta = true
 cpuUsageWorkaround = true
 downloadsWorkaround = true
-
-[icedos.applications.sunshine-headless.session.controllers]
-excludeHost = false
-
-[icedos.applications.sunshine-headless.session.sunshine]
-name = "Saloni City"
-
-[icedos.applications.sunshine]
-capSysAdmin = true
-
-[icedos.applications.sunshine.settings]
-capture = "kms"
-sunshine_name = "Saloni Desktop"
 
 [icedos.gaming.unshade]
 includeInIcedosGc = true

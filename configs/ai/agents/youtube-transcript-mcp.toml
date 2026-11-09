@@ -1,0 +1,11 @@
+[[icedos.repositories]]
+url = "github:icedos/ai-tools"
+modules = [
+  "youtube-transcript-mcp",
+]
+
+[icedos.ai-tools.mcp.youtube-transcript]
+agents = ["pi-agent"]
+
+[icedos.ai-tools.mcp.gateway.modes]
+youtube-transcript = "per-agent"

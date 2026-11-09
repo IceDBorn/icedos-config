@@ -1,0 +1,17 @@
+[[icedos.repositories]]
+url = "github:icedos/ai-tools"
+modules = [
+  "mcp-server",
+]
+
+[icedos.ai-tools.mcp.icedos.build]
+hosts = ["soupra@192.168.1.14", "knp@192.168.1.50", "local"]
+remoteExec = true
+
+[icedos.ai-tools.mcp.icedos.storage]
+priority = ["/mnt/games-ssd", "/mnt/games-ssd-2", "/mnt/games-hdd", "host"]
+
+[icedos.ai-tools.mcp.icedos.storage.drives]
+"/mnt/games-ssd" = "random"
+"/mnt/games-ssd-2" = "random"
+"/mnt/games-hdd" = "sequential"

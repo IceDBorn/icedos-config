@@ -1,9 +1,13 @@
 [[icedos.system.overlays.from-channel]]
 url = "github:nixos/nixpkgs/master"
-packages = []
+packages = ["llama-cpp-vulkan"]
 
 [[icedos.system.overlays.from-channel]]
 url = "github:nixos/nixpkgs/nixos-25.11"
+packages = []
+
+[[icedos.system.overlays.from-channel]]
+url = "github:nixos/nixpkgs/nixos-unstable"
 packages = []
 
 [[icedos.system.overlays.from-channel]]
@@ -17,3 +21,7 @@ packages = []
 [[icedos.system.overlays.from-channel]]
 url = "github:nixos/nixpkgs/staging-next"
 packages = []
+
+[[icedos.system.overlays.from-channel]]
+url = "github:nixos/nixpkgs/efeb377579cc96b7d59aa55e433d4e99b1470a3a"
+packages = ["mcp-nixos"]
