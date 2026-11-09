@@ -1,0 +1,12 @@
+[[icedos.repositories]]
+url = "github:icedos/ai-tools"
+modules = [
+  "basic-memory-mcp",
+  "context7-mcp",
+  "kwin-mcp",
+  "nixos-mcp",
+]
+
+[icedos.ai-tools.mcp.servers.vectorcraft]
+command = "nix-shell"
+args = ["-p", "vectorcraft", "--run", "vectorcraft-cli mcp"]

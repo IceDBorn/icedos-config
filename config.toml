@@ -26,6 +26,7 @@ email = "git.outsider841@simplelogin.fr"
 
 [icedos.system.zsh.aliases]
 u = """
+  sudo -l >/dev/null &&
   cd /home/ice/Projects/icedos &&
   icedos git rpull &&
   icedos rebuild --update
