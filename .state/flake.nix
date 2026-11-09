@@ -6,26 +6,26 @@
           follows = "nixpkgs";
         };
       };
-      url = "github:nix-community/home-manager/b787c48e2ec57a9d098f5c2721882a3bc1e16f97";
+      url = "github:nix-community/home-manager/782454e2b534532bf0dfbd23227cd9c98a7a7f28";
     };
     icedos-config = {
-      url = "path:/nix/store/34bcykyhbshcx1zhvfn46yfv49h9ikik-icedos-config";
+      url = "path:/nix/store/ancrbqdafy6wmxipfd5cln428lnq5s3v-icedos-config";
     };
     icedos-core = {
       follows = "icedos-config/icedos";
     };
     icedos-github_icedos_ai-tools = {
-      url = "github:icedos/ai-tools/9cd97cce4356f6a9cf68c82e2f8d488012c1eeb9";
+      url = "github:icedos/ai-tools/6b2e23368380ea17813dd19023e4786eab81b13e";
     };
     icedos-github_icedos_apps = {
-      url = "github:icedos/apps/bccb7855d94d9cef692eb35f67d5741672087705";
+      url = "github:icedos/apps/98c5d982f1435da42c2c9f1be8bbb447cc376adb";
     };
     icedos-github_icedos_apps-celluloid = {
       inputs = { };
-      url = "path:/nix/store/bakwi8d6hcgmmjnmrrr4nzvwjhwsbcix-icedos-github_icedos_apps-celluloid-subflake";
+      url = "path:/nix/store/gjy2rqnfy10nqpqkkbg6slbyp84y1xrb-icedos-github_icedos_apps-celluloid-subflake";
     };
     icedos-github_icedos_desktop = {
-      url = "github:icedos/desktop/e4a7077ae9cedadbf55d291f9cc236c0cf9be30d";
+      url = "github:icedos/desktop/d57fef6d0805caab612fafe8d13b894e31110b55";
     };
     icedos-github_icedos_desktop-stylix = {
       inputs = {
@@ -33,10 +33,10 @@
           follows = "nixpkgs";
         };
       };
-      url = "path:/nix/store/6r0qnzbbs6rdk0dqcyzx98cpkfz18nfs-icedos-github_icedos_desktop-stylix-subflake";
+      url = "path:/nix/store/yddglz11lhgy1iqayx8m1bg2pxvnkbcw-icedos-github_icedos_desktop-stylix-subflake";
     };
     icedos-github_icedos_gaming = {
-      url = "github:icedos/gaming/c42e97ab4f3d7b83d48405c6ac554a5ab2c7add3";
+      url = "github:icedos/gaming/f72e742b83a31e5f035739e290a9b146ae910e85";
     };
     icedos-github_icedos_gaming-prefixer = {
       inputs = {
@@ -55,14 +55,14 @@
       url = "path:/nix/store/b42rsxan9wnxbvk89hxc97c1rczny6hc-icedos-github_icedos_gaming-proton-launch-subflake";
     };
     icedos-github_icedos_hardware = {
-      url = "github:icedos/hardware/7753d8c54a3a9dd40ac5c57e259e1e3ce4188887";
+      url = "github:icedos/hardware/3f08237a653146401e0a812c41806f8e27b63590";
     };
     icedos-github_icedos_hardware-cachyos-kernel = {
       inputs = { };
-      url = "path:/nix/store/nkxb61c32y7h7s7x87xxf01yzakkrn49-icedos-github_icedos_hardware-cachyos-kernel-subflake";
+      url = "path:/nix/store/yg54ydjzggn369478c6ndxsf2hirpgqi-icedos-github_icedos_hardware-cachyos-kernel-subflake";
     };
     icedos-github_icedos_kde = {
-      url = "github:icedos/kde/51a6492c91385c18be7aa2d05ee9cbb87252146e";
+      url = "github:icedos/kde/d8e9b19f193095adfeca08a9786f3f95893c36be";
     };
     icedos-github_icedos_kde-default = {
       inputs = {
@@ -81,7 +81,7 @@
           follows = "nixpkgs";
         };
       };
-      url = "path:/nix/store/m7dkjcadh4cqacdi1gr77pqkz0qaylw7-icedos-github_icedos_kde-plasmazones-subflake";
+      url = "path:/nix/store/ib1sypg101ahv92gb9rxaizv24qnllr7-icedos-github_icedos_kde-plasmazones-subflake";
     };
     icedos-github_icedos_providers = {
       url = "github:icedos/providers/efbf9c9e0ab2b7eb56ddd0dcacfc31273229a55f";
@@ -92,7 +92,7 @@
           follows = "nixpkgs";
         };
       };
-      url = "path:/nix/store/7gxsbs75w8wlx184cj4q6icr7snjjyv2-icedos-github_icedos_providers-jovian-subflake";
+      url = "path:/nix/store/96kj2b5v6f7p9c2r1c3d9kjy35vj664j-icedos-github_icedos_providers-jovian-subflake";
     };
     icedos-github_icedos_providers-nur = {
       inputs = {
@@ -103,14 +103,14 @@
       url = "path:/nix/store/c4kbdm8j9zl9vl23mgclszb7cki87n36-icedos-github_icedos_providers-nur-subflake";
     };
     icedos-github_icedos_tweaks = {
-      url = "github:icedos/tweaks/f986891bcf3fa9863e368a7a99f03117f093a158";
+      url = "github:icedos/tweaks/48a8a2e6b08d490b9d110b92f15521a431f658a6";
     };
     icedos-state = {
       flake = false;
-      url = "path:/nix/store/ywfvylv4b5z7gpnds112xf7y31na0ar1-icedos";
+      url = "path:/nix/store/d2998z54v31yvp2mv5lkjzmx6crnx6cg-icedos";
     };
     nixpkgs = {
-      url = "github:nixos/nixpkgs/1d060086d60cb76a40cf37109f979d88a5bd6396";
+      url = "github:nixos/nixpkgs/c555305170f8bdcc9d420912c04cdf3d6d61d08c";
     };
   };
 

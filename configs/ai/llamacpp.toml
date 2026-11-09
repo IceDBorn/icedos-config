@@ -4,12 +4,17 @@ modules = ["llamacpp"]
 
 [icedos.ai-tools.llamacpp]
 patches = [
-  { url = "https://github.com/ggml-org/llama.cpp/pull/28507.diff", hash = "sha256-w2vp8CdYk7ksf8XiaW8WEdpcbzRbXV6JJCOJXXYWTk8=" },
+  { url = "https://github.com/ggml-org/llama.cpp/pull/31415.diff", hash = "sha256-0uXrw5oIdXhb2UQjb90LyFyrSufFHcspTGu3kcSevPw=" },
 ]
 priorityUsers = ["ice"]
 
+[icedos.ai-tools.llamacpp.source]
+version = "1.1.1"
+hash = "sha256-TbaztJwADE4M3BsdAQ/tz44UuzHWDRU6uWZWInzjgLw="
+npmDepsHash = "sha256-ogXf1Ay3TnCLbkMcXVHdZhxL3PzJdlMT+RyXpcy/Qrw="
+
 [icedos.ai-tools.llamacpp.lifecycle]
-idle = 120
+idle = 400
 
 [icedos.ai-tools.llamacpp.settings]
 flashAttn = true
@@ -20,14 +25,16 @@ typeV = "q8_0"
 
 [icedos.ai-tools.llamacpp.settings.mmproj]
 offload = false
-path = "/home/ice/.local/share/llamacpp/models/mmproj-Qwen3.8-27B-BF16.gguf"
+path = "/home/ice/.local/share/llamacpp/models/mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf"
 
 [icedos.ai-tools.llamacpp.settings.model]
-contextSize = 100000
-path = "/home/ice/.local/share/llamacpp/models/RVN-Qwen3.8-27B-Heretic-GSQ-RCO-IQ3_XXS-mtp.gguf"
+contextSize = 209715
+cpuMoe = 22
+path = "/home/ice/.local/share/llamacpp/models/Qwen4-35B-A3B-heretic-uncensored-IQ4_XS.gguf"
 
 [icedos.ai-tools.llamacpp.settings.model.thinking-level-map]
 minimal = "low"
+medium = "high"
 high = "xhigh"
 
 [icedos.ai-tools.llamacpp.settings.server]
@@ -37,5 +44,6 @@ parallel = 1
 type = "ngram-mod,draft-mtp"
 
 [icedos.ai-tools.llamacpp.settings.spec.draft]
+model = "/home/ice/.local/share/llamacpp/models/mtp-Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf"
 nMax = 2
 sampling = "probabilistic"

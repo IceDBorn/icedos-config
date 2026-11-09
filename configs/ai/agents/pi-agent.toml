@@ -1,0 +1,45 @@
+[[icedos.repositories]]
+url = "github:icedos/ai-tools"
+modules = ["pi-agent"]
+
+[icedos.ai-tools.pi-agent.default]
+ provider = "opencode-free"
+ model = "deepseek-v4.1-flash-free"
+
+[icedos.ai-tools.pi-agent.extensions]
+opencodeFree = true
+
+[icedos.ai-tools.pi-agent.extensions.context-language-models]
+enable = true
+
+[icedos.ai-tools.pi-agent.extensions.context-window-cap]
+enable = true
+
+[icedos.ai-tools.pi-agent.extensions.meters.power]
+enable = true
+windows = ["1m", "1h", "1d", "1w", "1M"]
+
+[icedos.ai-tools.pi-agent.extensions.recursive-language-models]
+enable = true
+autoload = true
+
+[icedos.ai-tools.pi-agent.settings.providers.opencode-free.modelOverrides]
+# "deepseek-v4.1-flash-free".contextWindow = 1048576 # 100%
+"deepseek-v4.1-flash-free".contextWindow = 293601 # 28%
+# "deepseek-v4.1-flash-free".contextWindow = 283116 # 27%
+# "deepseek-v4.1-flash-free".contextWindow = 272630 # 26%
+# "deepseek-v4.1-flash-free".contextWindow = 262144 # 25%
+# "deepseek-v4.1-flash-free".contextWindow = 251658 # 24%
+# "deepseek-v4.1-flash-free".contextWindow = 241172 # 23%
+# "deepseek-v4.1-flash-free".contextWindow = 230687 # 22%
+# "deepseek-v4.1-flash-free".contextWindow = 220201 # 21%
+# "deepseek-v4.1-flash-free".contextWindow = 209715 # 20%
+# "deepseek-v4.1-flash-free".contextWindow = 200000 # 19.07% (opencode default)
+# "deepseek-v4.1-flash-free".contextWindow = 199229 # 19%
+
+[icedos.ai-tools.pi-agent.settings.extra]
+defaultThinkingLevel = "max"
+
+[icedos.ai-tools.pi-agent.skills]
+codeReview = true
+opencodeFreeReview = true
